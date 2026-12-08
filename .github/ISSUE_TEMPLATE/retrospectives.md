@@ -31,7 +31,6 @@ URL: [Meeting link](https://eclipse.zoom.us/j/81872484707?pwd=dGl1QzcrTllWUkNWRU
 - [ ] Announce the start of the retrospective on the Slack #release channel.
 - [ ] Host the retrospective and compile a checklist of actions.
 - [ ] Complete any actions assigned to the host.
-- [ ] Create a new retrospective issue for the next release.
 - [ ] Close this issue.
 
 <details>
