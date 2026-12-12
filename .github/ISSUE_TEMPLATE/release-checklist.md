@@ -150,12 +150,6 @@ Release Week Checklist:
       - rerun(s):
 - [ ] **Check Upstream Tags, Mirror Tags & Trigger Builds For JDK8 AARCH32** This specific version is built from a separate mirror repository and has a separate build process; this is CURRENTLY not part of the automation which is handled for the other platforms and version. Also note that there is a separate properties file (testenv_arm32.properties) which needs to be updated.
 - [ ] **Add links to the [status doc](https://github.com/adoptium/temurin/issues/TEMPLATE_UPDATEME)** to indicate that the per-platform builds are ready.
-- [ ] **Add website banner.**
-  - [ ] Make a PR.
-  - [ ] Check it was automatically published to the website.
-  - [ ] Announce that we target releases to be available within:
-    - New release: 48 hours (primaries) or 7 days (secondaries) of the new TCK material being made available to us.
-    - Update release: 48-72 hours of the GA tags being available.
 - [ ] TC: **Remind** TCK testers (via Slack comment) to update a TCK triage issue with ownership and machine IP **before** running any interactive/automanual tests.
 - [ ] **Monitor and assist** the team during test triage (process outlined below)
   - **Summarise test results**.  Find each launched build pipeline in [TRSS](https://trss.adoptium.net/) to view a summary of test results.
@@ -186,7 +180,6 @@ Release Week Checklist:
 [publish]: https://github.com/adoptium/temurin-build/blob/master/RELEASING.md#at-ga-time
 - [ ] **Declare code freeze end;** opening up the code for further development.
 - [ ] **Disable code freeze bot.**
-- [ ] **Remove website banner.** (_automate_* via github workflow in website repository)
 - [ ] **Check for the presence of the jdk8u aarch32 GA tag and mirror it.** [Upstream Git repo.](https://github.com/openjdk/aarch32-port-jdk8u) - [Mirror job](https://ci.adoptium.net/view/git-mirrors/job/git-mirrors/job/adoptium/job/git-skara-aarch32-jdk8u/)
 - [ ] **Do all of the above for the jdk8u/aarch32 build (make sure you specify the overridePublishName parameter).**
 - [ ] TC: **Archive/upload all TCK results.**
