@@ -45,7 +45,7 @@ Activities are categorized by the **5 release swimlanes** and tagged with automa
 * 🧪 **Test & Compliance**: AQA test execution & triage, Temurin Compliance (TCK), and test node maintenance.
 * 📦 **Installers**: Native OS installers (Linux packages, Windows MSI, macOS PKG & notarization, Homebrew).
 * 🐳 **Container Images**: Official Docker Hub and Eclipse Temurin container image builds, tests, and manifest updates.
-* 📢 **Communications**: Status tracking, website banners, release notes, documentation, announcements, and retrospectives.
+* 📢 **Communications**: Status tracking, release notes, documentation, announcements, and retrospectives.
 
 **Automation Legend:**
 * 🤖 **[Automated]** — System triggers/runs automatically; human monitors or verifies completion.
@@ -116,7 +116,7 @@ Activities are categorized by the **5 release swimlanes** and tagged with automa
   - [ ] Submit Official Docker Library PR for updated tags.
 
 ### 📢 Communications
-- [ ] 🤖 **Website Release Banner:** Verify release banner is live on adoptium.net; manually publish if automation did not trigger it.
+- [ ] 🤖 **Website Release Banner:** Verify release banner is live on adoptium.net; manually fix it if not.
 - [ ] 👤 **Track Progress:** Check the [Release Status Issue](https://github.com/adoptium/temurin/issues/TEMPLATE_UPDATEME). AQA, TCK, published, installer and image statuses are updated automatically every 10 minutes (manual edits to the tables are overwritten); update the remaining content by hand.
 - [ ] ⚙️ **Generate & Publish Release Notes:**
   - [ ] Run [create_release_notes](https://ci.adoptium.net/job/build-scripts/job/release/job/create_release_notes/) per JDK version.
